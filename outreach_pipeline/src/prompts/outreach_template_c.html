@@ -1,0 +1,44 @@
+{# prompts/outreach_template_c.html #}
+{# Template C: Social proof / peer-company opener #}
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body { font-family: 'Trebuchet MS', sans-serif; font-size: 15px;
+           line-height: 1.65; color: #1c1c1c; max-width: 580px;
+           margin: 0 auto; padding: 24px; }
+    .cta { margin: 24px 0; }
+    .cta a { display: inline-block; background: #1c1c1c; color: #fff;
+             padding: 10px 20px; text-decoration: none; border-radius: 4px;
+             font-size: 14px; }
+    .signature { margin-top: 28px; font-size: 13px; color: #777;
+                 border-top: 1px solid #eee; padding-top: 16px; }
+  </style>
+</head>
+<body>
+  <p>Hi {{ first_name }},</p>
+
+  <p>
+    Several {{ industry or "growth-stage" }} companies similar to {{ company_name }}
+    have been using our platform to automate their entire outreach workflow —
+    from identifying lookalike prospects to landing verified emails in the inbox.
+  </p>
+
+  <p>
+    As {{ title }}, you're probably measured on pipeline quality as much as volume.
+    That's exactly the problem we solve: highly targeted outreach with zero manual
+    steps after the initial input.
+  </p>
+
+  <p>I'd love to show you what it looks like in practice — a 15-minute demo is
+  enough to see whether it fits your workflow.</p>
+
+  <p>Does Thursday or Friday afternoon work?</p>
+
+  <div class="signature">
+    {{ sender_name }}<br>
+    {{ sender_email }}
+  </div>
+</body>
+</html>

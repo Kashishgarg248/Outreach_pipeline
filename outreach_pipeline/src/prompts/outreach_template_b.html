@@ -1,0 +1,41 @@
+{# prompts/outreach_template_b.html #}
+{# Template B: Curiosity / question-led opener #}
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 15px;
+           line-height: 1.6; color: #222; max-width: 580px; margin: 0 auto; padding: 24px; }
+    .highlight { background: #f5f5f5; border-left: 3px solid #333;
+                 padding: 10px 16px; margin: 20px 0; }
+    .signature { margin-top: 28px; font-size: 13px; color: #666; }
+  </style>
+</head>
+<body>
+  <p>Hi {{ first_name }},</p>
+
+  <p>Quick question — how much time does your team currently spend on manual
+  outreach each week?</p>
+
+  <div class="highlight">
+    Most {{ title }}s we talk to say it's their biggest hidden cost — hours of
+    research, list building, and follow-up that could be fully automated.
+  </div>
+
+  <p>
+    We built a pipeline that handles the entire sourcing-to-send workflow for
+    companies like {{ company_name }}. The teams using it are reclaiming 10+
+    hours per week per rep.
+  </p>
+
+  <p>Worth a quick look? I can send over a short demo or jump on a call —
+  whichever is easier for you.</p>
+
+  <div class="signature">
+    {{ sender_name }}<br>
+    <a href="mailto:{{ sender_email }}">{{ sender_email }}</a>
+  </div>
+</body>
+</html>

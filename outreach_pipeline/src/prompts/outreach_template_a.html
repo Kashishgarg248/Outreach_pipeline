@@ -1,0 +1,42 @@
+{# prompts/outreach_template_a.html #}
+{# Template A: Direct value-proposition opener #}
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body { font-family: Georgia, serif; font-size: 16px; line-height: 1.7;
+           color: #1a1a1a; max-width: 600px; margin: 0 auto; padding: 20px; }
+    .signature { margin-top: 32px; border-top: 1px solid #e0e0e0; padding-top: 16px;
+                 font-size: 14px; color: #555; }
+  </style>
+</head>
+<body>
+  <p>Hi {{ first_name }},</p>
+
+  <p>
+    I came across {{ company_name }} while researching {{ industry or "your space" }} —
+    the work you're doing stood out immediately.
+  </p>
+
+  <p>
+    I'm reaching out because we've been helping {{ industry or "companies like yours" }}
+    teams cut their prospecting time by 60% while doubling qualified pipeline.
+    Given your role as {{ title }}, I thought this might be directly relevant.
+  </p>
+
+  <p>
+    Would a 15-minute call this week make sense? Happy to share a few specific
+    ideas that might apply to {{ company_name }}.
+  </p>
+
+  <p>Either way, keep up the great work — {{ company_name }} is building something
+  worth paying attention to.</p>
+
+  <div class="signature">
+    <strong>{{ sender_name }}</strong><br>
+    {{ sender_email }}
+  </div>
+</body>
+</html>
